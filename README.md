@@ -4,7 +4,7 @@ Welcome to the official home of the **Passion Project Club**! This is where we t
 
 ---
 
-## What We Do
+## What We Do ?
 We’re a student-led group dedicated to turning our ideas into actual, real-world projects. Whether it’s building an app, writing a business plan, running a research project, or designing something new, this club gives us the space and structure to get it done.
 
 ---
