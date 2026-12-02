@@ -16,7 +16,7 @@ We’re a student-led group dedicated to turning our ideas into actual, real-wor
 | Douaa | *Project Name* | creating an app| Brainstorming |
 | Louisa | *faint* | creating a short film| Brainstorming |
 | Anais | *Project Name* | creating a short film | Brainstorming |
-| Adnane | *Project Name* | blank | Brainstorming |
+| Adnane | *project self made* | body building | in progress |
 | Rian | *Project Name* | blank | Brainstorming |
 | Fouad | *Project Name* | blank | Brainstorming |
 
