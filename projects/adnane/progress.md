@@ -8,7 +8,7 @@
 
 # Week 1 
 
-##Dec 3, 2026
+## Dec 3, 2026 - starting off strong
 * **Stage:** Starting journey
   * Launched **Project Self Made** with a clear bodybuilding goal and commitment to the journey.
 * **In Progress:**
